@@ -1,0 +1,237 @@
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 28px 20px 56px;
+}
+
+.topbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 60px;
+  margin-bottom: 18px;
+}
+
+#title {
+  font-size: 1.4rem;
+  font-weight: 650;
+  margin: 0 0 0.25rem;
+  letter-spacing: 0;
+}
+
+#subtitle {
+  color: rgba(120, 120, 130, 1);
+  margin: 0 0 0.75rem;
+}
+
+.right-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: 10px;
+  max-width: 280px;
+  min-width: 0;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  align-self: flex-end;
+}
+
+.badge-weekday {
+  color: rgba(14, 112, 73, 1);
+  background: rgba(60, 200, 140, 0.2);
+  border: 1px solid rgba(60, 200, 140, 0.45);
+}
+
+.badge-weekend {
+  color: rgba(150, 78, 0, 1);
+  background: rgba(255, 170, 60, 0.24);
+  border: 1px solid rgba(255, 170, 60, 0.5);
+}
+
+.clock {
+  text-align: right;
+  max-width: 280px;
+  white-space: nowrap;
+}
+
+.clock-label,
+.clock-tz {
+  font-size: 0.85rem;
+  color: rgba(120, 120, 130, 1);
+  line-height: 1.2;
+}
+
+.clock-tz {
+  min-height: 1.2em;
+}
+
+.clock-time {
+  font-size: 1.25rem;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+  width: 8ch;
+  display: inline-block;
+  text-align: right;
+  line-height: 1.2;
+}
+
+.control {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+}
+
+.control legend,
+.control-label {
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+
+.phases {
+  display: flex;
+  gap: 8px;
+}
+
+.phase {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(80, 120, 255, 0.22);
+  background: #fff;
+  cursor: pointer;
+}
+
+.phase-on {
+  background: rgba(80, 120, 255, 0.1);
+  border-color: rgba(80, 120, 255, 0.55);
+}
+
+.phase input {
+  margin: 0;
+}
+
+.count-control input[type="range"] {
+  width: 100%;
+  accent-color: #4c6fff;
+}
+
+.go {
+  appearance: none;
+  border: 0;
+  border-radius: 12px;
+  background: #4c6fff;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.go:hover {
+  background: #3d5ef0;
+}
+
+.meta {
+  margin: 16px 0 0;
+  color: rgba(80, 80, 90, 1);
+}
+
+.time-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.time-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 56px;
+}
+
+.time-left,
+.time-right {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.time-right {
+  min-width: 100px;
+  text-align: right;
+}
+
+.time-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 18px;
+  border-radius: 16px;
+  font-size: 1.6rem;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+  background: rgba(80, 120, 255, 0.1);
+  border: 1px solid rgba(80, 120, 255, 0.22);
+  font-variant-numeric: tabular-nums;
+}
+
+.minutes-left {
+  font-size: 0.9rem;
+  font-weight: 650;
+  color: rgba(110, 110, 125, 1);
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .topbar {
+    flex-wrap: wrap;
+  }
+
+  .right-stack {
+    align-items: flex-start;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .badge {
+    align-self: flex-start;
+  }
+
+  .clock {
+    text-align: left;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .clock-time {
+    text-align: left;
+  }
+
+  .time-pill {
+    padding: 10px 14px;
+    font-size: 1.3rem;
+  }
+
+  .time-right {
+    min-width: 80px;
+  }
+}
